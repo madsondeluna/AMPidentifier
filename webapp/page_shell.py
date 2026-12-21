@@ -1160,7 +1160,7 @@ FOOTER_BAR = """<footer class="footer-bar glass glass-thin">
           <div class="logo-row">
             <a class="logo-link" href="https://lgbv-ufpe.net" target="_blank" rel="noopener" title="Laboratório de Genética e Biotecnologia Vegetal"><img src="/img/pure/lgbv.png" alt="Laboratório de Genética e Biotecnologia Vegetal"></a>
             <img src="/img/pure/lcm3.png" alt="LCM3" class="logo-lockup">
-            <img src="/img/pure/gb3.png" alt="Grupo de Pesquisa em Genética, Bioinformática, Biotecnologia e Biodiversidade (GB3), UPE" title="Grupo de Pesquisa em Genética, Bioinformática, Biotecnologia e Biodiversidade (GB3)" class="logo-lockup">
+            <a class="logo-link" href="http://dgp.cnpq.br/dgp/espelhorh/7394341362881575" target="_blank" rel="noopener" title="Grupo de Pesquisa em Genética, Bioinformática, Biotecnologia e Biodiversidade (GB3)"><img src="/img/pure/gb3.png" alt="Grupo de Pesquisa em Genética, Bioinformática, Biotecnologia e Biodiversidade (GB3), UPE" class="logo-lockup"></a>
           </div>
         </div>
       </div>
