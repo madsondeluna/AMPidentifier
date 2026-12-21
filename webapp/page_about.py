@@ -251,7 +251,7 @@ BODY = """
         <div class="card-glass author">
           <div class="author-name">Jo&atilde;o Pacifico Bezerra Neto</div>
           <div class="author-role">Original prototype and co-advisor</div>
-          <div class="author-affil">Universidade de Pernambuco (UPE), Petrolina</div>
+          <div class="author-affil">Research Group in Genetics, Bioinformatics, Biotechnology and Biodiversity (GB3), Universidade de Pernambuco (UPE), Petrolina</div>
           <div class="author-links"><svg class="icon icon-sm" aria-hidden="true"><use href="/pure/icons.svg#tag"></use></svg><a href="https://orcid.org/0000-0003-3861-4879" target="_blank" rel="noopener">0000-0003-3861-4879</a></div>
         </div>
 
